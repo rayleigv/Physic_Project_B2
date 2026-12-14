@@ -1,0 +1,23 @@
+{
+  "n_scenarios": 1000,
+  "split": [
+    700,
+    150,
+    150
+  ],
+  "copies": [
+    10,
+    3,
+    5
+  ],
+  "extra_train": 2100,
+  "sigma_rel": 0.001,
+  "new_p0": [
+    0.3,
+    1.0
+  ],
+  "T_mismatch": 315.0,
+  "timings": {
+    "generate_1000_s": 0.17307030300000292
+  }
+}
