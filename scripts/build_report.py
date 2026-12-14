@@ -385,6 +385,10 @@ def main():
         "python -m scripts.build_presentation. Тесты: python -m unittest discover -s tests -t .")
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    cp = doc.core_properties
+    cp.author = cp.last_modified_by = "Арианто Афифах Зулфа, Фам Куанг Зыонг"
+    cp.title = "Проводимости двух отверстий по давлениям в вакуумной системе"
+    cp.comments = ""
     doc.save(OUTPUT)
     print("saved", OUTPUT)
 

@@ -216,6 +216,10 @@ def main():
     ], 0.6, 1.4, 12.2, 5.8, size=19)
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    cp = prs.core_properties
+    cp.author = cp.last_modified_by = "Арианто Афифах Зулфа, Фам Куанг Зыонг"
+    cp.title = "Проводимости двух отверстий по давлениям в вакуумной системе"
+    cp.comments = ""
     prs.save(OUTPUT)
     print("saved", OUTPUT, len(prs.slides), "slides")
 
