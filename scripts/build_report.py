@@ -116,7 +116,7 @@ def main():
         r.font.size = Pt(size)
     for _ in range(4):
         doc.add_paragraph()
-    for text in ["Авторы: ______________________    Группа: P3231", "Декабрь 2026"]:
+    for text in ["Авторы: Арианто Афифах Зулфа, Фам Куанг Зыонг", "Группа: P3231", "Декабрь 2026"]:
         p = doc.add_paragraph(text)
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     doc.add_page_break()
